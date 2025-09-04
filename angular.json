@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "product_catalog": {
+    "Simple_Product_Catalog": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -25,7 +25,8 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "node_modules/bootstrap/dist/css/bootstrap.min.css"
             ]
           },
           "configurations": {
@@ -56,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "product_catalog:build:production"
+              "buildTarget": "Simple_Product_Catalog:build:production"
             },
             "development": {
-              "buildTarget": "product_catalog:build:development"
+              "buildTarget": "Simple_Product_Catalog:build:development"
             }
           },
           "defaultConfiguration": "development"

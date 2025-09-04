@@ -1,0 +1,34 @@
+<div class="d-flex justify-content-center align-items-center min-vh-100 bg-light">
+  <div *ngIf="product" class="card shadow" style="width: 32rem;">
+    <div class="card-body">
+      <table class="table table-bordered table-striped mb-0">
+        <tbody>
+          <tr>
+            <th class="text-center" colspan="2" style="font-size: 1.5rem;">{{ product.name }}</th>
+          </tr>
+          <tr>
+            <td class="fw-semibold">Price</td>
+            <td>${{ product.price }}</td>
+          </tr>
+          <tr>
+            <td class="fw-semibold">Location</td>
+            <td>{{ product.location }}</td>
+          </tr>
+          <tr>
+            <td class="fw-semibold">Availability</td>
+            <td>
+              <span [class]="product.availability === 'In Stock' ? 'text-success' : 'text-danger'">
+                {{ product.availability }}
+              </span>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" class="pt-3 text-center">
+              <a class="btn btn-sm btn-primary" routerLink="/products">Go Back</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
